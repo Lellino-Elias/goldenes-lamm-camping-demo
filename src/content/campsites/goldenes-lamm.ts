@@ -126,7 +126,7 @@ const goldenesLamm: CampsiteConfig = {
       { src: `${IMG}/gallery-b13c94f2de.webp`, alt: "Steg an einem türkisen Bergsee an einem Sommertag" },
       { src: `${IMG}/gallery-16a90db130.webp`, alt: "Bergsee zwischen den Gipfeln in der Naturparkregion Reutte" },
       { src: `${IMG}/hero-33acd89628.webp`, alt: "Burgenwelt und Highline bei Reutte im Sommer" },
-      { src: `${IMG}/gallery-bf40894df6.webp`, alt: "Aussicht von der Burgruine Ehrenberg über das Tal" },
+      { src: `${IMG}/gallery-bf40894df6.webp`, alt: "Kinder erkunden die Burgwelt Ehrenberg bei Reutte" },
     ],
   },
 
